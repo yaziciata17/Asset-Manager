@@ -42,8 +42,9 @@ jobs:
           PORT: 3000
           BASE_PATH: /
         run: |
-          cd artifacts/gt-metabolic && pnpm run build
+          cd artifacts/gt-metabolic && python3 scripts/build_i18n.py && pnpm run build
           cp ../../CNAME ./dist/public/CNAME || true
+          python3 scripts/make_tr.py dist/public
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
