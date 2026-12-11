@@ -136,7 +136,7 @@ MAG.update({
     "Airport Transfers": "Havalimanı Transferleri",
     "VIP Istanbul Transport": "VIP İstanbul Ulaşımı",
     "Payments are processed directly via": "Ödemeler doğrudan",
-    "ITEM Medical Technologies": "ITEM Medical Technologies üzerinden alınır.",
+    "ITEM Medical Technologies": "ITEM Medical Technologies üzerinden alınır",
     "Next cohort:": "Sonraki dönem:",
     "September 15, 2026": "15 Eylül 2026",
     "· Cerrahpaşa University Hospital, Istanbul": "· Cerrahpaşa Üniversitesi Hastanesi, İstanbul",
